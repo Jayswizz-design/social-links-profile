@@ -1,0 +1,434 @@
+.box1{
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+.img1{
+    width: 100%;
+    height: 600px;
+}
+.img2{
+    position: absolute;
+    top: 260px;
+    left: 610px;
+}
+.para0{
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    color: white;
+    font-family: "Barlow", sans-serif; 
+    font-weight: bold;
+    font-size: 25px;
+}
+.para1{
+    position: absolute;
+    top: 20px;
+    left: 1000px;
+    color: white;
+    font-family: "Fraunces", serif;
+    text-size-adjust: 20px;
+    font-weight: bold;
+}
+.para2{
+    position: absolute;
+    top: 100px;
+    left: 450px;
+    color: white;
+    font-family: "Fraunces", serif;
+    font-size: 40px;
+    font-weight: bold;
+}
+.box2a{
+    position: absolute;
+    width: 600px;
+    height: 400px;
+    background-color: rgb(209, 204, 204);
+    padding: 20px;
+    font-family:"Barlow", sans-serif; 
+    margin-top: -4px;
+}
+.img3{
+    position: absolute;
+    left: 640px;
+    top: 0px;
+    width: 624px;
+    height: 440px;
+}
+.button{
+    border-radius: 20px;
+    font-family: "Barlow", sans-serif; 
+    font-weight: bold;
+    font-size: 13px;
+    border-color: white;
+    border-bottom-color: white;
+}
+.img4{
+    position: absolute;
+    top: 1047px;
+    width: 639px;
+    height: 440px;
+}
+.box3b{
+    position: absolute;
+    left: 648px;
+    top: 1047px;
+    width: 583px;
+    height: 400px;
+    background-color: antiquewhite;
+    padding: 20px;
+    font-family: "Fraunces", serif;
+}
+.para3{
+    font-weight: bold;
+    font-size: 25px;
+    position: absolute;
+    left: 100px;
+}
+.para3a{
+    font-weight: bold;
+    font-size: 25px;
+    position: absolute;
+    left: 100px;
+    top: 50px;
+    font-family: "Fraunces", serif;
+}
+.para4{
+    font-size: 15px;
+    position: absolute;
+    left: 100px;
+    top: 120px;
+    font-family: "Barlow", sans-serif;
+}
+.para5{
+    font-size: 15px;
+    position: absolute;
+    left: 100px;
+    top: 200px;
+    font-weight: bold;
+    font-family: "Fraunces", serif;
+    text-decoration: yellow;
+}
+.para6{
+    font-weight: bold;
+    font-size: 25px;
+    position: absolute;
+    left: 100px; 
+}
+.para6b{
+    font-weight: bold;
+    font-size: 25px;
+    position: absolute;
+    left: 100px;
+    top: 50px;
+    font-family: "Fraunces", serif;  
+}
+.para7{
+    font-size: 15px;
+    position: absolute;
+    left: 100px;
+    top: 120px;
+    font-family: "Barlow", sans-serif; 
+}
+.para8{
+    font-size: 15px;
+    position: absolute;
+    left: 100px;
+    top: 200px;
+    font-weight: bold;
+    font-family: "Fraunces", serif;   
+}
+.img5{
+    position: absolute;
+    top: 1487px;
+    height: 440px;
+    width: 639px;
+}
+.img6{
+    position: absolute;
+    top: 1487px;
+    height: 440px;
+    width: 625px;
+    left: 647px;
+}
+.para9{
+    position: absolute;
+    top: 1710px;
+    left: 225px;
+    padding: 20px;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: "Fraunces", serif;
+}
+.para10{
+    position: absolute;
+    top: 1750px;
+    left: 125px;
+    padding: 40px;
+    font-family: "Fraunces", serif;  
+}
+.para11{
+    position: absolute;
+    top: 1770px;
+    left: 129px;
+    padding: 40px;  
+    font-family: "Fraunces", serif;  
+}
+.para12{
+    position: absolute;
+    top: 1790px;
+    left: 139px;
+    padding: 40px;  
+    font-family: "Fraunces", serif;
+}
+.para13{
+    position: absolute;
+    top: 1680px;
+    left: 870px;
+    padding: 40px;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: "Fraunces", serif;
+}
+.para14{
+    position: absolute;
+    top: 1745px;
+    left: 800px;
+    padding: 40px; 
+    font-family: "Fraunces", serif;  
+}
+.para15{
+    position: absolute;
+    top: 1765px;
+    left: 790px;
+    padding: 40px;
+    font-family: "Fraunces", serif;    
+}
+.para16{
+    position: absolute;
+    top: 1785px;
+    left: 890px;
+    padding: 40px;
+    font-family: "Fraunces", serif;   
+}
+.box5{
+    width: 1264px;
+    background-color: rgb(215, 225, 225);
+    position: absolute;
+    top: 1926px;
+    height: 500px;
+}
+.para17{
+    position: absolute;
+    left: 540px;
+    top: 100px;
+    font-family: "Fraunces", serif;  
+    font-weight: bold;
+}
+.img7{
+    border-radius: 200px;
+    position: absolute;
+    top: 164px;
+    width: 50px;
+    margin-left: 150px;
+}
+.img8{
+    border-radius:70px;
+    position: absolute;
+    left: 600px;
+    width: 50px;
+    top: 164px;
+}
+.img9{
+    border-radius: 70px;
+    position: absolute;
+    width: 50px;
+    left: 1050px;
+    top: 160px;
+}
+.para18{
+    position: absolute;
+    left: 60px;
+    top: 240px;
+    font-family: "Fraunces", serif;  
+}
+.para19{
+    position: absolute;
+    left: 60px;
+    top: 260px; 
+    font-family: "Fraunces", serif;  
+}
+.para20{
+    position: absolute;
+    left: 60px;
+    top: 280px;
+    font-family: "Fraunces", serif;  
+}
+.para21{
+    position: absolute;
+    left: 135px;
+    top: 320px;
+    font-weight: bold;
+    font-family: "Fraunces", serif;  
+}
+.para22{
+    position: absolute;
+    left: 100px;
+    top: 350px; 
+    font-family: "Fraunces", serif;    
+}
+.para23{
+    position: absolute;
+    left: 500px;
+    top: 240px;
+    font-family: "Fraunces", serif;  
+}
+.para24{
+    position: absolute;
+    left: 500px;
+    top: 260px; 
+    font-family: "Fraunces", serif;  
+}
+.para25{
+    position: absolute;
+    left: 500px;
+    top: 280px;
+    font-family: "Fraunces", serif;  
+}
+.para26{
+    position: absolute;
+    left: 590px;
+    top: 320px;
+    font-weight: bold;
+    font-family: "Fraunces", serif;  
+}
+.para27{
+    position: absolute;
+    left: 550px;
+    top: 350px;
+    font-family: "Fraunces", serif;  
+}
+.para28{
+    position: absolute;
+    left: 930px;
+    top: 240px; 
+    font-family: "Fraunces", serif;  
+}
+.para29{
+    position: absolute;
+    left: 930px;
+    top: 260px;  
+    font-family: "Fraunces", serif;  
+}
+.para30{
+     position: absolute;
+    left: 930px;
+    top: 280px; 
+    font-family: "Fraunces", serif;  
+}
+.para31{
+    position: absolute;
+    left: 1030px;
+    top: 313px; 
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Fraunces", serif;  
+}
+.para32{
+    position: absolute;
+    left: 1005px;
+    top: 350px;
+    font-family: "Fraunces", serif;   
+}
+.box6{
+    position: relative;
+}
+.img10{
+    position: absolute;
+    top: 1814px;
+    width: 320px;
+    height: 400px;
+}
+.img11{
+    position: absolute;
+    top: 1814px;
+    width: 320px;
+    height: 400px;
+    left: 300px;
+}
+.img12{
+    position: absolute;
+    top: 1814px;
+    width: 320px;
+    height: 400px;
+    left: 620px;
+}
+.img13{
+    position: absolute;
+    top: 1814px;
+    width: 323px;
+    height: 400px;
+    left: 940px;
+}
+.box7{
+    background-color:hsl(167, 34%, 41%);
+    position: relative;
+    height: 200px;
+    width: 1263px;
+    top: 2198px;
+}
+.para33{
+    position: absolute;
+    left: 570px;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: "Fraunces", serif;  
+}
+.para34{
+    position: absolute;
+    left: 480px;
+    top: 60px;
+    font-family: "Fraunces", serif;  
+}
+.para35{
+    position: absolute;
+    left: 580px;
+    top: 60px; 
+    font-family: "Fraunces", serif;  
+}
+.para36{
+    position: absolute;
+    left: 680px;
+    top: 60px;
+    font-family: "Fraunces", serif;  
+}
+.img14{
+    position: absolute;
+    left: 520px;
+    top: 150px;
+}
+.img15{
+    position: absolute;
+    left: 570px;
+    top: 150px;
+}
+.img16{
+    position: absolute;
+    left: 620px;
+    top: 150px;
+}
+.img17{
+    position: absolute;
+    left: 670px;
+    top: 150px;
+}
+@media(max-width:600px){
+    .box1{
+        width: 100%;
+        font-size: 12px;
+    }
+    .box2a{
+        width: 600px;
+        height: 150px;
+    }
+}

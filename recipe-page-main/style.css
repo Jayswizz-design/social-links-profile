@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 700px;
+    height: 1900px;
+    background-color:hsl(30, 54%, 90%);
+    margin:auto;
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    
+}
+
+.box1{
+    width:500px;
+    height: 1700px;
+    background-color:hsl(0, 0%, 100%);
+    margin-left: 100px;
+    margin-top: 10px;
+    border-radius: 15px;
+    font-style: normal;
+    justify-content: right;
+}
+
+.box1 img{
+    height: 200px;
+    width: 420px;
+    margin-top: 30px;
+    justify-content: center;
+    border-radius: 15px;
+    margin-left: 42px;
+}
+
+.food{
+  font-size: 33px;
+  margin-left: 41px;
+  font-family: "Young Serif", serif;
+}
+
+.food1{
+    justify-content: center;
+    margin-left: 42px;
+    margin-right: 31.3px;
+    font-size: 14px;
+    font-family: "Outfit", sans-serif;
+    font-style: normal;
+}
+
+.box2{
+    height: 200px;
+    width: 420px;
+    background-color: rgb(246, 235, 241);
+    margin-left: 35px;
+    
+}
+
+.preparation1{
+    margin-left: 20px;
+    font-family: "Outfit", sans-serif;
+    font-size: 26px;
+    color: hsl(332, 51%, 32%)
+}
+
+.list1, .list2, .list3{
+    margin-left: 40px;
+    font-family: "Outfit", sans-serif;
+}
+
+.total, .preparation, .cooking{
+   font-family: "Outfit", sans-serif; 
+}
+
+.ingredients{
+   font-family: "Young Serif", serif;
+   font-size: 26px;
+   color:hsl(14, 45%, 36%);
+}
+
+.list4, .list5, .list6, .list7, .list8{
+   margin-left: 15px;
+   font-family: "Outfit", sans-serif;
+   font-size: 14px;
+} 
+
+.instruction{
+   font-family: "Young Serif", serif;
+   font-size: 26px;
+   color:hsl(14, 45%, 36%);  
+}
+
+.list9, .list10, .list11, .list12, .list13, .list14{
+   margin-left: 15px;
+   font-family: "Outfit", sans-serif;
+   font-size: 14px;
+   font-style: normal;
+}
+
+.nutrition{
+   font-family: "Young Serif", serif;
+   font-size: 26px;
+   color:hsl(14, 45%, 36%);
+}
+
+.para{
+   font-family: "Outfit", sans-serif;
+   font-size: 11px;
+   font-style: normal;  
+}
+.t1, .t3, .t5, .t7{
+   font-family: "Outfit", sans-serif;
+   font-size: 14px;
+   font-style: normal;  
+   display: inline; 
+   margin-left: 10px;
+   margin-bottom: 10px;
+    
+} 
+.t2{
+   font-family: "Outfit", sans-serif;
+   font-size: 13px;
+   font-style: normal;
+   color:hsl(14, 45%, 36%); 
+   display: inline;
+   margin-left: 300px;
+   justify-content: center;
+}
+.t4{
+  font-family: "Outfit", sans-serif;
+   font-size: 13px;
+   font-style: normal;
+   color:hsl(14, 45%, 36%); 
+   display: inline;
+   margin-left: 320px;
+   justify-content: center;  
+}
+.t6{
+    font-family: "Outfit", sans-serif;
+   font-size: 13px;
+   font-style: normal;
+   color:hsl(14, 45%, 36%); 
+   display: inline;
+   margin-left: 310px;
+   justify-content: center;
+}
+.t8{
+    font-family: "Outfit", sans-serif;
+   font-size: 13px;
+   font-style: normal;
+   color:hsl(14, 45%, 36%); 
+   display: inline;
+   margin-left: 333px;
+   justify-content: center;
+}
+
+.hr{
+   margin: 10px 0;
+   align-items: center;
+}
+
+@media(max-width: 600px){
+    .box{
+        margin-left: -120px;
+        background-color: white;
+        align-items: center;
+        margin-right: -570px;
+        justify-content: center;
+        margin-top: -140px;
+        margin-bottom: -1700px;
+    }
+}

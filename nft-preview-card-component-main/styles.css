@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    height: 520px;
+    width: 800px;
+    margin: auto;
+    background-color: hsl(216, 50%, 16%);
+    align-items: center;
+    margin-top: 10px;
+    padding-top: 20px;
+}
+.box1{
+    height: 450px;
+    width: 260px;
+    margin: auto;
+    background-color:hsl(217, 54%, 11%);
+    border-radius: 15px;
+    box-shadow: 15px;
+    padding-top: 10px;
+    margin-top: 20px;
+    
+}
+.box2{
+    height: 430px;
+    width: 240px;
+    margin: auto;   
+    background-color:hsl(215, 32%, 27%);
+    border-radius: 15px;
+    padding-top:16px;
+}
+.box2 img{
+    border-radius: 15px;
+    margin-left: 16px;
+  
+} 
+.para{
+    color: white;
+    margin-left: 20px;
+    font-family: "Outfit", sans-serif;
+}
+.para1{
+    color:hsl(215, 51%, 70%);
+    margin-left: 20px;
+    font-family: "Outfit", sans-serif;
+    font-size: 12px;
+}
+.para2{
+    color:hsl(178, 100%, 50%) ;
+    font-family: "Outfit", sans-serif;
+    font-size: 12px;   
+}
+.para2 img{
+    height: 12px;
+    display: inline-block;  
+}
+.para3{
+    color:hsl(215, 51%, 70%);
+    font-family: "Outfit", sans-serif;
+    font-size: 12px;
+    margin-left: 55px;
+}
+.para3 img{
+    height: 12px;
+    display: inline-block;
+}
+.para4{
+    color:hsl(215, 51%, 70%);
+    margin-left: 2px;
+    font-family: "Outfit", sans-serif;
+    font-size: 12px;
+    margin-top: 9px;
+}
+.para4 img{
+    border: 2px solid white;
+}
+.para5{
+    margin-left: 15px;
+    color:hsl(215, 51%, 70%);
+    font-family: "Outfit", sans-serif;
+    font-size: 12px;
+    justify-content: center;
+}
+.para6{
+    color: white;
+    font-family: "Outfit", sans-serif;  
+    font-size: 12px;
+}
+.para2, .para3{
+    display: inline-block;
+}
+.para4, .para5, .para6{
+    display: inline-block;
+}
+
+.hr{
+    color: gray ;
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+
